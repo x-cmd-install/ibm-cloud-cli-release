@@ -17,7 +17,7 @@ x install ibm-cloud-cli-release
 
 ## Release
 
-- **Latest**: `v2.49.0` (2026-11-05)
+- **Latest**: `v2.50.0` (2026-12-14)
 - **Last commit**: 2026-11-05
 
 ## Popularity
@@ -26,18 +26,18 @@ x install ibm-cloud-cli-release
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 8 · **Open PRs**: 0 · **Closed issues**: 193 · **Open issues**: 26 · **Commits**: 44
+- **Releases**: 129 · **Merged PRs**: 8 · **Open PRs**: 0 · **Closed issues**: 193 · **Open issues**: 26 · **Commits**: 44
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 2 | 1 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-15 | 4 | 1 | 0 | 0 | 0 | 4 |
-| last180d | 2026-06-17 | 7 | 2 | 0 | 1 | 1 | 7 |
-| 360d | 2025-12-19 | 13 | 2 | 0 | 3 | 3 | 8 |
-| last720d | 2024-12-24 | 30 | 2 | 0 | 4 | 9 | 12 |
+| 30d | 2026-11-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 3 | 1 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-16 | 5 | 1 | 0 | 0 | 0 | 4 |
+| last180d | 2026-06-18 | 8 | 2 | 0 | 1 | 1 | 7 |
+| 360d | 2025-12-20 | 14 | 2 | 0 | 3 | 3 | 8 |
+| last720d | 2024-12-25 | 31 | 2 | 0 | 4 | 9 | 12 |
 
 ## Improve this data
 
@@ -48,4 +48,4 @@ Install metadata for ibm-cloud-cli-release lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:52:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:52:44Z._
