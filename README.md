@@ -32,12 +32,12 @@ x install ibm-cloud-cli-release
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 2 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 4 | 1 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 7 | 2 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 14 | 2 | 0 | 3 | 3 | 0 |
-| last720d | 2025-01-08 | 31 | 2 | 0 | 4 | 9 | 12 |
+| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 2 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-10-01 | 4 | 1 | 0 | 0 | 0 | 4 |
+| last180d | 2026-07-03 | 7 | 2 | 0 | 0 | 0 | 7 |
+| 360d | 2026-01-04 | 14 | 2 | 0 | 3 | 3 | 8 |
+| last720d | 2025-01-09 | 31 | 2 | 0 | 4 | 9 | 12 |
 
 ## Improve this data
 
@@ -48,4 +48,4 @@ Install metadata for ibm-cloud-cli-release lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:11:23Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:23:20Z._
